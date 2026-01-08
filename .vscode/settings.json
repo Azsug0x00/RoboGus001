@@ -1,0 +1,23 @@
+{
+    "ROS2.distro": "jazzy",
+    "python.autoComplete.extraPaths": [
+        "/home/guslab/ros2_for_scratch/install/turtle_controller_py/lib/python3.12/site-packages",
+        "/home/guslab/ros2_for_scratch/install/my_py_pkg/lib/python3.12/site-packages",
+        "/home/guslab/ros2_for_scratch/install/my_robot_interfaces/lib/python3.12/site-packages",
+        "/home/guslab/ros2_final_project/install/my_robot_bringup/lib/python3.12/site-packages",
+        "/home/guslab/ros2_final_project/install/ros_robot_controller_msgs/lib/python3.12/site-packages",
+        "/home/guslab/ros2_final_project/install/ros_robot_controller/lib/python3.12/site-packages",
+        "/home/guslab/ros2_final_project/install/my_robot_description/lib/python3.12/site-packages",
+        "/opt/ros/jazzy/lib/python3.12/site-packages"
+    ],
+    "python.analysis.extraPaths": [
+        "/home/guslab/ros2_for_scratch/install/turtle_controller_py/lib/python3.12/site-packages",
+        "/home/guslab/ros2_for_scratch/install/my_py_pkg/lib/python3.12/site-packages",
+        "/home/guslab/ros2_for_scratch/install/my_robot_interfaces/lib/python3.12/site-packages",
+        "/home/guslab/ros2_final_project/install/my_robot_bringup/lib/python3.12/site-packages",
+        "/home/guslab/ros2_final_project/install/ros_robot_controller_msgs/lib/python3.12/site-packages",
+        "/home/guslab/ros2_final_project/install/ros_robot_controller/lib/python3.12/site-packages",
+        "/home/guslab/ros2_final_project/install/my_robot_description/lib/python3.12/site-packages",
+        "/opt/ros/jazzy/lib/python3.12/site-packages"
+    ]
+}

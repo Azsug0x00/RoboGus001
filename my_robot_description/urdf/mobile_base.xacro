@@ -1,0 +1,339 @@
+<?xml version="1.0" ?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" xmlns:gz="http://gazebosim.org/schema">
+
+  <link name="base_footprint"/>
+
+  <link name="base_link">
+    <inertial>
+      <origin
+        xyz="0.00990866002135265 0.000534665042422108 0.00596841595598238"
+        rpy="0 0 0" />
+      <mass value="0.407152768370836" />
+      <inertia
+        ixx="0.000387892741376044"
+        ixy="-9.25233373758572E-06"
+        ixz="-3.36303622857155E-06"
+        iyy="0.000650535075124069"
+        iyz="-1.41745669789779E-06"
+        izz="0.000974533045998482" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="file:///home/guslab/ros2_final_project/src/my_robot_description/meshes/base_link.STL" />
+      </geometry>
+      <material name="blue"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/guslab/ros2_final_project/src/my_robot_description/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="front_right_wheel">
+    <inertial>
+      <origin
+        xyz="1.52655665885959E-16 0.0155530688947523 -6.93889390390723E-18"
+        rpy="0 0 0" />
+      <mass value="0.1" />
+      <inertia
+        ixx="3.86549135903975E-06"
+        ixy="1.34939934638014E-21"
+        ixz="2.83880577557051E-21"
+        iyy="3.58114937298915E-06"
+        iyz="1.55752367350653E-22"
+        izz="3.86549135903973E-06" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/guslab/ros2_final_project/src/my_robot_description/meshes/front_right_wheel.STL" />
+      </geometry>
+      <material name="yellow"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/guslab/ros2_final_project/src/my_robot_description/meshes/front_right_wheel.STL" />
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="front_left_wheel">
+    <inertial>
+      <origin
+        xyz="-3.2612801348364E-16 -0.0156241047289093 -1.94289029309402E-16"
+        rpy="0 0 0" />
+      <mass value="0.1" />
+      <inertia
+        ixx="3.86551686659735E-06"
+        ixy="-3.71173913855085E-22"
+        ixz="-9.42313598651134E-21"
+        iyy="3.58096927182106E-06"
+        iyz="1.07128423996321E-21"
+        izz="3.86551686659736E-06" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/guslab/ros2_final_project/src/my_robot_description/meshes/front_left_wheel.STL" />
+      </geometry>
+      <material name="yellow"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/guslab/ros2_final_project/src/my_robot_description/meshes/front_left_wheel.STL" />
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="rear_right_wheel">
+    <inertial>
+      <origin
+        xyz="-3.46944695195361E-16 0.0157118837838558 -6.59194920871187E-17"
+        rpy="0 0 0" />
+      <mass value="0.1" />
+      <inertia
+        ixx="3.86551686659735E-06"
+        ixy="-7.97180747679368E-22"
+        ixz="-9.34872419724043E-21"
+        iyy="3.58096927182106E-06"
+        iyz="1.04171722347211E-21"
+        izz="3.86551686659736E-06" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/guslab/ros2_final_project/src/my_robot_description/meshes/rear_right_wheel.STL" />
+      </geometry>
+      <material name="yellow"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/guslab/ros2_final_project/src/my_robot_description/meshes/rear_right_wheel.STL" />
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="rear_left_wheel">
+    <inertial>
+      <origin
+        xyz="-6.24500451351651E-16 -0.0156886387869579 1.90819582357449E-16"
+        rpy="0 0 0" />
+      <mass value="0.1" />
+      <inertia
+        ixx="3.86549135903975E-06"
+        ixy="1.2677545915513E-21"
+        ixz="3.3351319145608E-21"
+        iyy="3.58114937298915E-06"
+        iyz="-7.1412220345593E-23"
+        izz="3.86549135903973E-06" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/guslab/ros2_final_project/src/my_robot_description/meshes/rear_left_wheel.STL" />
+      </geometry>
+      <material name="yellow"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/guslab/ros2_final_project/src/my_robot_description/meshes/rear_left_wheel.STL" />
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="laser_base">
+    <inertial>
+      <origin
+        xyz="0.0108911157717047 -0.000566586699200698 0.0151350360821593"
+        rpy="0 0 0" />
+      <mass value="0.0730824537324822" />
+      <inertia
+        ixx="1.95800498750162E-05"
+        ixy="-1.04071641443212E-07"
+        ixz="-4.28351028990101E-07"
+        iyy="2.41260126656207E-05"
+        iyz="9.38674489781257E-09"
+        izz="4.14185709085838E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/guslab/ros2_final_project/src/my_robot_description/meshes/lidar_base.STL" />
+      </geometry>
+      <material name="grey"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/guslab/ros2_final_project/src/my_robot_description/meshes/lidar_base.STL" />
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="first_gripper">
+        <inertial>
+          <origin
+            xyz="0.0438001040730733 0.0297171163104298 -0.00636943844786932"
+            rpy="0 0 0" />
+          <mass value="0.0739353411995581" />
+          <inertia
+            ixx="2.09235641821318E-05"
+            ixy="7.56530576982665E-07"
+            ixz="-5.47492962149644E-13"
+            iyy="1.62124246695429E-05"
+            iyz="1.54657924108804E-08"
+            izz="2.90288042994337E-05" />
+        </inertial>
+        <visual>
+          <origin xyz="0 0 0" rpy="0 0 0" />
+          <geometry>
+            <mesh filename="file:///home/guslab/ros2_final_project/src/my_robot_description/meshes/first_gripper.STL" />
+          </geometry>
+          <material name="">
+            <color rgba="0.8 0.8 0.8 1" />
+          </material>
+        </visual>
+        <collision>
+          <origin xyz="0 0 0" rpy="0 0 0" />
+          <geometry>
+            <mesh filename="file:///home/guslab/ros2_final_project/src/my_robot_description/meshes/first_gripper.STL" />
+          </geometry>
+        </collision>
+    </link>
+
+ <!--
+ 
+ ========================= joint ==========================
+ 
+  -->
+
+  <joint name="base_joint" type="fixed">
+    <parent link="base_footprint"/>
+    <child link="base_link"/>
+    <origin xyz="0 0 0.05" rpy="0 0 0"/>
+  </joint>
+
+  <joint name="joint_front_right_wheel" type="continuous">
+    <origin xyz="0.056433 -0.10573 -0.025" rpy="0 0 0" />
+    <parent link="base_link" />
+    <child link="front_right_wheel" />
+    <axis xyz="0 1 0" />
+    <!-- <dynamics damping="0.1" friction="0.1" /> -->
+  </joint>
+  
+  <joint name="joint_front_left_wheel" type="continuous">
+    <origin xyz="0.056433 0.10636 -0.0245" rpy="0 0 0" />
+    <parent link="base_link" />
+    <child link="front_left_wheel" />
+    <axis xyz="0 1 0" />
+    <dynamics damping="0.1" friction="0.1" />
+  </joint>
+
+    <joint name="joint_rear_right_wheel" type="continuous">
+    <origin xyz="-0.052367 -0.10582 -0.0245" rpy="0 0 0" />
+    <parent link="base_link" />
+    <child link="rear_right_wheel" />
+    <axis xyz="0 1 0" />
+    <dynamics damping="0.1" friction="0.1" />
+  </joint>
+
+  <joint name="joint_rear_left_wheel" type="continuous">
+    <origin xyz="-0.052367 0.10627 -0.025" rpy="0 0 0" />
+    <parent link="base_link" />
+    <child link="rear_left_wheel" />
+    <axis xyz="0 1 0" />
+    <dynamics damping="0.1" friction="0.1" />
+  </joint>
+
+  <joint name="joint_laser_base" type="fixed">
+    <origin xyz="-0.030299 0.0019841 0.0746" rpy="0 0 0" />
+    <parent link="base_link" />
+    <child link="laser_base" />
+    <axis xyz="0 0 1" />
+  </joint>
+
+  <joint name="first_gripper_joint" type="continuous">
+    <origin xyz="0.10053 -0.027529 0.0056509" rpy="0 0 0" />
+    <parent link="base_link" />
+    <child link="first_gripper" />
+    <axis xyz="0 -1 0" />
+    <limit lower="0.0" upper="0.002" effort="100" velocity="100"/>
+    <dynamics friction="0.3" damping="0.3"/>
+  </joint>
+
+  <gazebo reference='joint_front_right_wheel'>
+    <collision>
+      <surface>
+        <friction>
+          <ode>
+            <mu>1.0</mu>
+            <mu2>0.0</mu2>
+            <fdir1 gz:expressed_in="base_footprint">1 -1 0</fdir1>
+          </ode>
+        </friction>
+      </surface>
+    </collision>
+  </gazebo>
+
+  <gazebo reference='joint_front_left_wheel'>
+    <collision>
+      <surface>
+        <friction>
+          <ode>
+            <mu>1.0</mu>
+            <mu2>0.0</mu2>
+            <fdir1 gz:expressed_in="base_footprint">1 1 0</fdir1>
+          </ode>
+        </friction>
+      </surface>
+    </collision>
+  </gazebo>
+
+  <gazebo reference='joint_rear_right_wheel'>
+    <collision>
+      <surface>
+        <friction>
+          <ode>
+            <mu>1.0</mu>
+            <mu2>0.0</mu2>
+            <fdir1 gz:expressed_in="base_footprint">1 1 0</fdir1>
+          </ode>
+        </friction>
+      </surface>
+    </collision>
+  </gazebo>
+
+  <gazebo reference='joint_rear_left_wheel'>
+    <collision>
+      <surface>
+        <friction>
+          <ode>
+            <mu>1.0</mu>
+            <mu2>0.0</mu2>
+            <fdir1 gz:expressed_in="base_footprint">1 -1 0</fdir1>
+          </ode>
+        </friction>
+      </surface>
+    </collision>
+  </gazebo>
+
+  <gazebo reference="base_link">
+    <mu1>0.000002</mu1>
+    <mu2>0.000002</mu2>
+    <!-- <material>Gazebo/Red</material> -->
+  </gazebo>
+
+  
+
+</robot>

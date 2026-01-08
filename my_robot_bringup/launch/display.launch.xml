@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<launch>
+
+    <arg name="use_sim_time" default="true" description="Flag to enable use_sim_time"/>
+    <let name="urdf_path" value="$(find-pkg-share my_robot_description)/urdf/my_robot.urdf.xacro"/>
+    <let name="gazebo_config_path" value="$(find-pkg-share my_robot_bringup)/config/gazebo_bridge.yaml"/>
+    <let name="rviz_config_path" value="$(find-pkg-share my_robot_description)/rviz/default_view.rviz"/>
+
+    <node pkg="robot_state_publisher" exec="robot_state_publisher">
+        <param name="robot_description"
+               value="$(command 'xacro $(var urdf_path)')"/>
+        <param name="use_sim_time" value="$(var use_sim_time)"/>
+    </node>
+
+    <node pkg="ros_gz_bridge" exec="parameter_bridge">
+        <param name="config_file"
+               value="$(var gazebo_config_path)"/>
+    </node>
+
+    <node pkg="rviz2" exec="rviz2" 
+          args="-d $(var rviz_config_path) --ros-args -p use_sim_time:=$(var use_sim_time)"/>
+
+    <include
+        file="$(find-pkg-share ros_gz_sim)/launch/gz_sim.launch.py">
+        <arg name="gz_args" value="$(find-pkg-share my_robot_bringup)/worlds/model.sdf -r"/>
+    </include>
+
+    <node pkg="ros_gz_sim" exec="create" args="-topic robot_description"/>
+
+    <node pkg="my_robot_bringup" exec="cmd2motor">
+        <param name="use_sim_time" value="$(var use_sim_time)"/>
+    </node>
+
+    <node pkg="ros_robot_controller" exec="ros_robot_controller">
+        <param name="use_sim_time" value="$(var use_sim_time)"/>
+    </node>
+
+</launch>

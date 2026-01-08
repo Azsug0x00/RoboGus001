@@ -1,0 +1,23 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${workspaceFolder}/.vscode/browse.vc.db",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/home/guslab/ros2_for_scratch/install/my_robot_interfaces/include/**",
+        "/home/guslab/ros2_final_project/install/ros_robot_controller_msgs/include/**",
+        "/opt/ros/jazzy/include/**",
+        "/home/guslab/backup_ros2/src/my_robot_bringup/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ros2",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++17"
+    }
+  ],
+  "version": 4
+}
